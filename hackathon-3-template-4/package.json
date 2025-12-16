@@ -16,7 +16,7 @@
     "axios": "^1.7.9",
     "idna-uts46": "^1.1.0",
     "lucide-react": "^0.468.0",
-    "next": "^15.1.5",
+    "next": "15.1.11",
     "next-sanity": "^9.8.35",
     "punycode": "^2.3.0",
     "react": "^19.0.0",
